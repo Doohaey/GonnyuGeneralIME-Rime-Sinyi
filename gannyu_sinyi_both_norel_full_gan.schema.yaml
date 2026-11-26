@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_sinyi_both_norel_full_gan
   name: sinyi
-  version: "1.3.3"
+  version: "1.3.6"
 translator:
   dictionary: gannyu_sinyi
   prism: gannyu_sinyi_full_gan
@@ -1065,10 +1065,10 @@ speller:
     - fuzz/^Ghat$/Fha/
     - fuzz/^Ghat$/Fhak/
     - derive/^Ghau$/Fhao/
-    - derive/^Gheoi$/Fheroi/
-    - derive/^Gheoi$/Fhiroi/
     - derive/^Ghoe$/Fhoer/
     - derive/^Ghoe$/Fhoir/
+    - derive/^Ghoei$/Fhoeri/
+    - derive/^Ghoei$/Fhoiri/
     - fuzz/^Ghoek$/Fhoe/
     - fuzz/^Ghoek$/Fhoer/
     - derive/^Ghoek$/Fhoerk/
@@ -1992,8 +1992,6 @@ speller:
     - fuzz/^Gsek$/Fsirt/
     - derive/^Gsen$/Fsern/
     - derive/^Gsen$/Fsirn/
-    - derive/^Gseoi$/Fseroi/
-    - derive/^Gseoi$/Fsiroi/
     - fuzz/^Gset$/Fse/
     - fuzz/^Gset$/Fsek/
     - fuzz/^Gset$/Fsep/
@@ -2025,6 +2023,8 @@ speller:
     - derive/^Gsiêt$/Fsiet/
     - fuzz/^Gsiêt$/Fsiê/
     - fuzz/^Gsiêt$/Fsiêk/
+    - derive/^Gsoei$/Fsoeri/
+    - derive/^Gsoei$/Fsoiri/
     - fuzz/^Gsok$/Fso/
     - fuzz/^Gsok$/Fsot/
     - fuzz/^Gsuak$/Fsua/
