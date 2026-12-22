@@ -1563,8 +1563,6 @@ use_preset_vocabulary: false
 作礼	zuo Gli	100000
 作礼	zuo li	100000
 你	Gni	120000
-你	Gnï	120000
-你	ni	120000
 你们	Gni Gmun	129000
 你们	Gni men	129000
 你们	ni men	129000
@@ -1647,11 +1645,11 @@ use_preset_vocabulary: false
 侄	Gtek	120000
 侄	Gtit	100000
 侄	zhi	120000
-侄女	Gtek Gnï	125096
+侄女	Gtek Gni	125096
 侄女	Gtek nv	125096
-侄女	Gtit Gnï	125096
+侄女	Gtit Gni	125096
 侄女	Gtit nv	125096
-侄女	zhi Gnï	125096
+侄女	zhi Gni	125096
 侄女	zhi nv	125096
 侄子	Gtek Gzï	126096
 侄子	Gtek zi	126096
@@ -2770,12 +2768,12 @@ use_preset_vocabulary: false
 剖	Gpo	108773
 剖	Gpêu	108773
 剖	pou	108773
-剖鱼仔	Gpo Gnï Gdê	108773
-剖鱼仔	Gpo Gnï zai	108773
+剖鱼仔	Gpo Gni Gdê	108773
+剖鱼仔	Gpo Gni zai	108773
 剖鱼仔	Gpo yu Gdê	108773
 剖鱼仔	Gpo yu zai	108773
-剖鱼仔	pou Gnï Gdê	108773
-剖鱼仔	pou Gnï zai	108773
+剖鱼仔	pou Gni Gdê	108773
+剖鱼仔	pou Gni zai	108773
 剖鱼仔	pou yu Gdê	108773
 剖鱼仔	pou yu zai	108773
 剥	Gbok	120000
@@ -3774,13 +3772,13 @@ use_preset_vocabulary: false
 后生仔	hou Gsang zai	120000
 后生仔	hou sheng Gdê	120000
 后生仔	hou sheng zai	120000
-后生女	Ghêu Gsang Gnï	120000
+后生女	Ghêu Gsang Gni	120000
 后生女	Ghêu Gsang nv	120000
-后生女	Ghêu sheng Gnï	120000
+后生女	Ghêu sheng Gni	120000
 后生女	Ghêu sheng nv	120000
-后生女	hou Gsang Gnï	120000
+后生女	hou Gsang Gni	120000
 后生女	hou Gsang nv	120000
-后生女	hou sheng Gnï	120000
+后生女	hou sheng Gni	120000
 后生女	hou sheng nv	120000
 后辈	Ghêu Gbi	125000
 后辈	Ghêu bei	125000
@@ -3896,9 +3894,9 @@ use_preset_vocabulary: false
 启蒙读书	qi meng du shu	120000
 吴	Gng	200000
 吴	wu	200000
-吴语	Gng Gnï	200000
+吴语	Gng Gni	200000
 吴语	Gng yu	200000
-吴语	wu Gnï	200000
+吴语	wu Gni	200000
 吴语	wu yu	200000
 吴越	Gng Gyuot	200000
 吴越	Gng yue	200000
@@ -4936,9 +4934,9 @@ use_preset_vocabulary: false
 处不好	chu Gbut hao	120000
 处不好	chu bu Ghau	120000
 处不好	chu bu hao	120000
-处理鱼	Gqyu Gli Gnï	120000
+处理鱼	Gqyu Gli Gni	120000
 处理鱼	Gqyu Gli yu	120000
-处理鱼	chu Gli Gnï	120000
+处理鱼	chu Gli Gni	120000
 处理鱼	chu Gli yu	120000
 处理鱼	chu li yu	120000
 处理鸡	Gqyu Gli Gji	120000
@@ -5225,32 +5223,32 @@ use_preset_vocabulary: false
 奢	she	120000
 奥	Gngau	155000
 奥	ao	155000
-女	Gnï	120000
+女	Gni	120000
 女	nv	120000
-女人	Gnï Gnin	127000
-女人	Gnï ren	127000
+女人	Gni Gnin	127000
+女人	Gni ren	127000
 女人	nv Gnin	127000
 女人	nv ren	127000
-女仔	Gnï Gdê	127000
-女仔	Gnï zai	127000
+女仔	Gni Gdê	127000
+女仔	Gni zai	127000
 女仔	nv Gdê	127000
 女仔	nv zai	127000
-女儿	Gnï Geo	127000
-女儿	Gnï er	127000
+女儿	Gni Geo	127000
+女儿	Gni er	127000
 女儿	nv Geo	127000
 女儿	nv er	127000
-女婿	Gnï Gsi	125479
-女婿	Gnï xu	125479
+女婿	Gni Gsi	125479
+女婿	Gni xu	125479
 女婿	nv Gsi	125479
 女婿	nv xu	125479
-女孩	Gnï Ghoi	127000
-女孩	Gnï hai	127000
+女孩	Gni Ghoi	127000
+女孩	Gni hai	127000
 女孩	nv Ghoi	127000
 女孩	nv hai	127000
-女晏人	Gnï Gngan Gnin	127000
-女晏人	Gnï Gngan ren	127000
-女晏人	Gnï yan Gnin	127000
-女晏人	Gnï yan ren	127000
+女晏人	Gni Gngan Gnin	127000
+女晏人	Gni Gngan ren	127000
+女晏人	Gni yan Gnin	127000
+女晏人	Gni yan ren	127000
 女晏人	nv Gngan Gnin	127000
 女晏人	nv Gngan ren	127000
 女晏人	nv yan Gnin	127000
@@ -5331,7 +5329,7 @@ use_preset_vocabulary: false
 妇	Gfu	120000
 妇	Gwu	120000
 妇	fu	120000
-妇女	Gfu Gnï	120000
+妇女	Gfu Gni	120000
 妇女	Gfu nv	120000
 妇女	fu nv	120000
 妇科	Gfu Gko	120000
@@ -5507,16 +5505,16 @@ use_preset_vocabulary: false
 娥	e	120000
 娩	Gmiên	120000
 娩	mian	120000
-娱	Gnï	101372
+娱	Gni	101372
 娱	yu	101372
-娱乐	Gnï Glok	101372
-娱乐	Gnï le	101372
+娱乐	Gni Glok	101372
+娱乐	Gni le	101372
 娱乐	yu Glok	101372
 娱乐	yu le	101372
-娱乐圈	Gnï Glok Gqyuon	101372
-娱乐圈	Gnï Glok quan	101372
-娱乐圈	Gnï le Gqyuon	101372
-娱乐圈	Gnï le quan	101372
+娱乐圈	Gni Glok Gqyuon	101372
+娱乐圈	Gni Glok quan	101372
+娱乐圈	Gni le Gqyuon	101372
+娱乐圈	Gni le quan	101372
 娱乐圈	yu Glok Gqyuon	101372
 娱乐圈	yu Glok quan	101372
 娱乐圈	yu le Gqyuon	101372
@@ -5931,7 +5929,7 @@ use_preset_vocabulary: false
 寒舍	Ghon she	50000
 寒舍	han Gsa	50000
 寒舍	han she	50000
-寓	Gnï	106824
+寓	Gni	106824
 寓	yu	106824
 寝	Gqin	120000
 寞	Gmok	120000
@@ -6138,9 +6136,9 @@ use_preset_vocabulary: false
 尐	jie	100000
 少	Gsêu	200000
 少	shao	200000
-少女	Gsêu Gnï	120000
+少女	Gsêu Gni	120000
 少女	Gsêu nv	120000
-少女	shao Gnï	120000
+少女	shao Gni	120000
 少女	shao nv	120000
 少年	Gsêu Gniên	120000
 少年	Gsêu nian	120000
@@ -7141,7 +7139,7 @@ use_preset_vocabulary: false
 徛到	Gqi dao	106972
 徛到	ji Gdau	106972
 徛到	ji dao	106972
-御	Gnï	102098
+御	Gni	102098
 御	yu	102098
 循	Gsun	120000
 循	xun	120000
@@ -7585,7 +7583,7 @@ use_preset_vocabulary: false
 愉	Gyi	107329
 愉	yu	107329
 意	Gyi	145000
-愚	Gnï	120000
+愚	Gni	120000
 愚	yu	120000
 感	Ggon	145000
 感	gan	145000
@@ -7772,79 +7770,44 @@ use_preset_vocabulary: false
 戳	Gcok	200000
 戳	Gqiok	200000
 戳	chuo	200000
-戳你埋屄	Gcok Gnï Gmai Gbiêt	122000
-戳你埋屄	Gcok Gnï Gmai bi	122000
-戳你埋屄	Gcok ni Gmai Gbiêt	122000
-戳你埋屄	Gcok ni Gmai bi	122000
-戳你埋屄	chuo Gnï Gmai Gbiêt	122000
-戳你埋屄	chuo Gnï Gmai bi	122000
-戳你埋屄	chuo ni Gmai Gbiêt	122000
-戳你埋屄	chuo ni Gmai bi	122000
+戳你埋屄	Gcok Gni Gmai Gbiêt	122000
+戳你埋屄	Gcok Gni Gmai bi	122000
+戳你埋屄	chuo Gni Gmai Gbiêt	122000
+戳你埋屄	chuo Gni Gmai bi	122000
 戳你埋屄	chuo ni mai bi	122000
-戳你爷子个	Gcok Gnï Gya Gzï Ggo	122000
-戳你爷子个	Gcok Gnï Gya Gzï ge	122000
-戳你爷子个	Gcok Gnï Gya zi Ggo	122000
-戳你爷子个	Gcok Gnï Gya zi ge	122000
-戳你爷子个	Gcok Gnï ye Gzï Ggo	122000
-戳你爷子个	Gcok Gnï ye Gzï ge	122000
-戳你爷子个	Gcok Gnï ye zi Ggo	122000
-戳你爷子个	Gcok Gnï ye zi ge	122000
-戳你爷子个	Gcok ni Gya Gzï Ggo	122000
-戳你爷子个	Gcok ni Gya Gzï ge	122000
-戳你爷子个	Gcok ni Gya zi Ggo	122000
-戳你爷子个	Gcok ni Gya zi ge	122000
-戳你爷子个	Gcok ni ye Gzï Ggo	122000
-戳你爷子个	Gcok ni ye Gzï ge	122000
-戳你爷子个	Gcok ni ye zi Ggo	122000
-戳你爷子个	Gcok ni ye zi ge	122000
-戳你爷子个	chuo Gnï Gya Gzï Ggo	122000
-戳你爷子个	chuo Gnï Gya Gzï ge	122000
-戳你爷子个	chuo Gnï Gya zi Ggo	122000
-戳你爷子个	chuo Gnï Gya zi ge	122000
-戳你爷子个	chuo Gnï ye Gzï Ggo	122000
-戳你爷子个	chuo Gnï ye Gzï ge	122000
-戳你爷子个	chuo Gnï ye zi Ggo	122000
-戳你爷子个	chuo Gnï ye zi ge	122000
-戳你爷子个	chuo ni Gya Gzï Ggo	122000
-戳你爷子个	chuo ni Gya Gzï ge	122000
-戳你爷子个	chuo ni Gya zi Ggo	122000
-戳你爷子个	chuo ni Gya zi ge	122000
-戳你爷子个	chuo ni ye Gzï Ggo	122000
-戳你爷子个	chuo ni ye Gzï ge	122000
-戳你爷子个	chuo ni ye zi Ggo	122000
+戳你爷子个	Gcok Gni Gya Gzï Ggo	122000
+戳你爷子个	Gcok Gni Gya Gzï ge	122000
+戳你爷子个	Gcok Gni Gya zi Ggo	122000
+戳你爷子个	Gcok Gni Gya zi ge	122000
+戳你爷子个	Gcok Gni ye Gzï Ggo	122000
+戳你爷子个	Gcok Gni ye Gzï ge	122000
+戳你爷子个	Gcok Gni ye zi Ggo	122000
+戳你爷子个	Gcok Gni ye zi ge	122000
+戳你爷子个	chuo Gni Gya Gzï Ggo	122000
+戳你爷子个	chuo Gni Gya Gzï ge	122000
+戳你爷子个	chuo Gni Gya zi Ggo	122000
+戳你爷子个	chuo Gni Gya zi ge	122000
+戳你爷子个	chuo Gni ye Gzï Ggo	122000
+戳你爷子个	chuo Gni ye Gzï ge	122000
+戳你爷子个	chuo Gni ye zi Ggo	122000
+戳你爷子个	chuo Gni ye zi ge	122000
 戳你爷子个	chuo ni ye zi ge	122000
-戳你爷子埋屄	Gcok Gnï Gya Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok Gnï Gya Gzï Gmai bi	122000
-戳你爷子埋屄	Gcok Gnï Gya zi Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok Gnï Gya zi Gmai bi	122000
-戳你爷子埋屄	Gcok Gnï ye Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok Gnï ye Gzï Gmai bi	122000
-戳你爷子埋屄	Gcok Gnï ye zi Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok Gnï ye zi Gmai bi	122000
-戳你爷子埋屄	Gcok ni Gya Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok ni Gya Gzï Gmai bi	122000
-戳你爷子埋屄	Gcok ni Gya zi Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok ni Gya zi Gmai bi	122000
-戳你爷子埋屄	Gcok ni ye Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok ni ye Gzï Gmai bi	122000
-戳你爷子埋屄	Gcok ni ye zi Gmai Gbiêt	122000
-戳你爷子埋屄	Gcok ni ye zi Gmai bi	122000
-戳你爷子埋屄	chuo Gnï Gya Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	chuo Gnï Gya Gzï Gmai bi	122000
-戳你爷子埋屄	chuo Gnï Gya zi Gmai Gbiêt	122000
-戳你爷子埋屄	chuo Gnï Gya zi Gmai bi	122000
-戳你爷子埋屄	chuo Gnï ye Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	chuo Gnï ye Gzï Gmai bi	122000
-戳你爷子埋屄	chuo Gnï ye zi Gmai Gbiêt	122000
-戳你爷子埋屄	chuo Gnï ye zi Gmai bi	122000
-戳你爷子埋屄	chuo ni Gya Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	chuo ni Gya Gzï Gmai bi	122000
-戳你爷子埋屄	chuo ni Gya zi Gmai Gbiêt	122000
-戳你爷子埋屄	chuo ni Gya zi Gmai bi	122000
-戳你爷子埋屄	chuo ni ye Gzï Gmai Gbiêt	122000
-戳你爷子埋屄	chuo ni ye Gzï Gmai bi	122000
-戳你爷子埋屄	chuo ni ye zi Gmai Gbiêt	122000
-戳你爷子埋屄	chuo ni ye zi Gmai bi	122000
+戳你爷子埋屄	Gcok Gni Gya Gzï Gmai Gbiêt	122000
+戳你爷子埋屄	Gcok Gni Gya Gzï Gmai bi	122000
+戳你爷子埋屄	Gcok Gni Gya zi Gmai Gbiêt	122000
+戳你爷子埋屄	Gcok Gni Gya zi Gmai bi	122000
+戳你爷子埋屄	Gcok Gni ye Gzï Gmai Gbiêt	122000
+戳你爷子埋屄	Gcok Gni ye Gzï Gmai bi	122000
+戳你爷子埋屄	Gcok Gni ye zi Gmai Gbiêt	122000
+戳你爷子埋屄	Gcok Gni ye zi Gmai bi	122000
+戳你爷子埋屄	chuo Gni Gya Gzï Gmai Gbiêt	122000
+戳你爷子埋屄	chuo Gni Gya Gzï Gmai bi	122000
+戳你爷子埋屄	chuo Gni Gya zi Gmai Gbiêt	122000
+戳你爷子埋屄	chuo Gni Gya zi Gmai bi	122000
+戳你爷子埋屄	chuo Gni ye Gzï Gmai Gbiêt	122000
+戳你爷子埋屄	chuo Gni ye Gzï Gmai bi	122000
+戳你爷子埋屄	chuo Gni ye zi Gmai Gbiêt	122000
+戳你爷子埋屄	chuo Gni ye zi Gmai bi	122000
 戳你爷子埋屄	chuo ni ye zi mai bi	122000
 戳屄	Gcok Gbiêt	127000
 戳屄	Gcok bi	127000
@@ -8413,12 +8376,12 @@ use_preset_vocabulary: false
 挬煞	Gbêt sha	120000
 挬煞	bo Gsat	120000
 挬煞	bo sha	120000
-挬鱼仔	Gbêt Gnï Gdê	120000
-挬鱼仔	Gbêt Gnï zai	120000
+挬鱼仔	Gbêt Gni Gdê	120000
+挬鱼仔	Gbêt Gni zai	120000
 挬鱼仔	Gbêt yu Gdê	120000
 挬鱼仔	Gbêt yu zai	120000
-挬鱼仔	bo Gnï Gdê	120000
-挬鱼仔	bo Gnï zai	120000
+挬鱼仔	bo Gni Gdê	120000
+挬鱼仔	bo Gni zai	120000
 挬鱼仔	bo yu Gdê	120000
 挬鱼仔	bo yu zai	120000
 挬鸡	Gbêt Gji	120000
@@ -11442,7 +11405,7 @@ use_preset_vocabulary: false
 渊	yuan	120000
 渐	Gqiên	145000
 渐	jian	145000
-渔	Gnï	120000
+渔	Gni	120000
 渔	yu	120000
 渗	Gcan	108153
 渗	shen	108153
@@ -12494,9 +12457,9 @@ use_preset_vocabulary: false
 甲	Ggaik	130000
 甲	Ggat	130000
 甲	jia	130000
-甲鱼	Ggat Gnï	100000
+甲鱼	Ggat Gni	100000
 甲鱼	Ggat yu	100000
-甲鱼	jia Gnï	100000
+甲鱼	jia Gni	100000
 甲鱼	jia yu	100000
 申	Gsen	145000
 申	shen	145000
@@ -14255,9 +14218,9 @@ use_preset_vocabulary: false
 粟米	su mi	123016
 粤	Gyuot	145000
 粤	yue	145000
-粤语	Gyuot Gnï	145000
+粤语	Gyuot Gni	145000
 粤语	Gyuot yu	145000
-粤语	yue Gnï	145000
+粤语	yue Gni	145000
 粤语	yue yu	145000
 粥	Gduk	120000
 粥	zhou	120000
@@ -14514,18 +14477,18 @@ use_preset_vocabulary: false
 给到	Gjit dao	101679
 给到	gei Gdau	101679
 给到	gei dao	101679
-给鱼开膛	Gjit Gnï Gkoi Gtong	108773
-给鱼开膛	Gjit Gnï Gkoi tang	108773
-给鱼开膛	Gjit Gnï kai Gtong	108773
-给鱼开膛	Gjit Gnï kai tang	108773
+给鱼开膛	Gjit Gni Gkoi Gtong	108773
+给鱼开膛	Gjit Gni Gkoi tang	108773
+给鱼开膛	Gjit Gni kai Gtong	108773
+给鱼开膛	Gjit Gni kai tang	108773
 给鱼开膛	Gjit yu Gkoi Gtong	108773
 给鱼开膛	Gjit yu Gkoi tang	108773
 给鱼开膛	Gjit yu kai Gtong	108773
 给鱼开膛	Gjit yu kai tang	108773
-给鱼开膛	gei Gnï Gkoi Gtong	108773
-给鱼开膛	gei Gnï Gkoi tang	108773
-给鱼开膛	gei Gnï kai Gtong	108773
-给鱼开膛	gei Gnï kai tang	108773
+给鱼开膛	gei Gni Gkoi Gtong	108773
+给鱼开膛	gei Gni Gkoi tang	108773
+给鱼开膛	gei Gni kai Gtong	108773
+给鱼开膛	gei Gni kai tang	108773
 给鱼开膛	gei yu Gkoi Gtong	108773
 给鱼开膛	gei yu Gkoi tang	108773
 给鱼开膛	gei yu kai Gtong	108773
@@ -15220,13 +15183,13 @@ use_preset_vocabulary: false
 胖	Gpuon	102768
 胖	pan	102768
 胖	pang	102768
-胖头鱼	Gpong Ghêu Gnï	120000
+胖头鱼	Gpong Ghêu Gni	120000
 胖头鱼	Gpong Ghêu yu	120000
-胖头鱼	Gpong tou Gnï	120000
+胖头鱼	Gpong tou Gni	120000
 胖头鱼	Gpong tou yu	120000
-胖头鱼	pang Ghêu Gnï	120000
+胖头鱼	pang Ghêu Gni	120000
 胖头鱼	pang Ghêu yu	120000
-胖头鱼	pang tou Gnï	120000
+胖头鱼	pang tou Gni	120000
 胖头鱼	pang tou yu	120000
 胗	Gqin	120000
 胗	zhen	120000
@@ -15319,9 +15282,9 @@ use_preset_vocabulary: false
 脚车仔	jiao Gta de	100000
 脚车仔	jiao che Gdê	100000
 脚车仔	jiao che de	100000
-脚鱼	Gjiok Gnï	100000
+脚鱼	Gjiok Gni	100000
 脚鱼	Gjiok yu	100000
-脚鱼	jiao Gnï	100000
+脚鱼	jiao Gni	100000
 脚鱼	jiao yu	100000
 脯	Gpu	105797
 脱	Ghot	120000
@@ -16162,7 +16125,7 @@ use_preset_vocabulary: false
 虚	Gsï	120000
 虚	Gxi	120000
 虚	xu	120000
-虞	Gnï	72855
+虞	Gni	72855
 虞	yu	72855
 虫	Gtung	145000
 虫	chong	145000
@@ -17275,7 +17238,7 @@ use_preset_vocabulary: false
 详	Gsiong	120000
 详	xiang	120000
 诬	Gwu	120000
-语	Gnï	120000
+语	Gni	120000
 语	yu	120000
 误	Gng	160000
 误	wu	160000
@@ -17593,9 +17556,9 @@ use_preset_vocabulary: false
 赣江	Ggon jiang	120000
 赣江	gan Ggong	120000
 赣江	gan jiang	120000
-赣语	Ggon Gnï	120000
+赣语	Ggon Gni	120000
 赣语	Ggon yu	120000
-赣语	gan Gnï	120000
+赣语	gan Gni	120000
 赣语	gan yu	120000
 赣越	Ggon Gyuot	200000
 赣越	Ggon yue	200000
@@ -18495,7 +18458,7 @@ use_preset_vocabulary: false
 遂川	Gsi chuan	100000
 遂川	sui Gtuon	100000
 遂川	sui chuan	100000
-遇	Gnï	120000
+遇	Gni	120000
 遇	yu	120000
 遍	Gpiên	180000
 遍	bian	180000
@@ -19224,9 +19187,9 @@ use_preset_vocabulary: false
 阱	jing	120000
 防	Gfong	170000
 防	fang	170000
-防御	Gfong Gnï	170000
+防御	Gfong Gni	170000
 防御	Gfong yu	170000
-防御	fang Gnï	170000
+防御	fang Gni	170000
 防御	fang yu	170000
 阳	Gyong	170000
 阳	yang	170000
@@ -19705,12 +19668,12 @@ use_preset_vocabulary: false
 颠	Gdiên	120000
 颠	Gliên	120000
 颠	dian	120000
-颠女人	Gliên Gnï Gnin	100000
-颠女人	Gliên Gnï ren	100000
+颠女人	Gliên Gni Gnin	100000
+颠女人	Gliên Gni ren	100000
 颠女人	Gliên nv Gnin	100000
 颠女人	Gliên nv ren	100000
-颠女人	dian Gnï Gnin	100000
-颠女人	dian Gnï ren	100000
+颠女人	dian Gni Gnin	100000
+颠女人	dian Gni ren	100000
 颠女人	dian nv Gnin	100000
 颠女人	dian nv ren	100000
 颤	Gdên	120000
@@ -19952,10 +19915,10 @@ use_preset_vocabulary: false
 魏	Gwui	120000
 魏	wei	120000
 魔	Gmo	120000
-鱼	Gnï	180000
+鱼	Gni	180000
 鱼	yu	180000
-鱼仔	Gnï Gdê	127500
-鱼仔	Gnï zai	127500
+鱼仔	Gni Gdê	127500
+鱼仔	Gni zai	127500
 鱼仔	yu Gdê	127500
 鱼仔	yu zai	127500
 鱿	Gyiu	4902
@@ -19988,9 +19951,9 @@ use_preset_vocabulary: false
 鲫	Gjiêk	120000
 鲫	Gzêk	120000
 鲫	ji	120000
-鲫鱼	Gzêk Gnï	125548
+鲫鱼	Gzêk Gni	125548
 鲫鱼	Gzêk yu	125548
-鲫鱼	ji Gnï	125548
+鲫鱼	ji Gni	125548
 鲫鱼	ji yu	125548
 鲶	Gniên	120000
 鲶	nian	120000
@@ -20016,9 +19979,9 @@ use_preset_vocabulary: false
 鳙脑	Gsung nao	125548
 鳙脑	yong Glau	125548
 鳙脑	yong nao	125548
-鳙鱼	Gsung Gnï	125548
+鳙鱼	Gsung Gni	125548
 鳙鱼	Gsung yu	125548
-鳙鱼	yong Gnï	125548
+鳙鱼	yong Gni	125548
 鳙鱼	yong yu	125548
 鳞	Glin	120000
 鸟	Gtiêu	127500

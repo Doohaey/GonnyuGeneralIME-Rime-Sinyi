@@ -217,8 +217,6 @@ speller:
     - derive/^Gniêt$/Fniet/
     - derive/^Gniêu$/Fnieeu/
     - derive/^Gniêu$/Fnieu/
-    - derive/^Gnï$/Fni/
-    - derive/^Gnï$/Fnii/
     - derive/^Goe$/Foer/
     - derive/^Goe$/Foir/
     - derive/^Goen$/Foern/
