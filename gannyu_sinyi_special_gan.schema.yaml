@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_sinyi_special_gan
   name: sinyi
-  version: "1.4.1"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_sinyi
   prism: gannyu_sinyi_special_gan
@@ -19,8 +19,6 @@ speller:
     - derive/^Gbet$/Fbirt/
     - derive/^Gbiek$/Fbierk/
     - derive/^Gbiek$/Fbiirk/
-    - derive/^Gbiet$/Fbiert/
-    - derive/^Gbiet$/Fbiirt/
     - derive/^Gbiê$/Fbie/
     - derive/^Gbiê$/Fbiee/
     - derive/^Gbiên$/Fbieen/
@@ -223,8 +221,6 @@ speller:
     - derive/^Goen$/Foirn/
     - derive/^Goet$/Foert/
     - derive/^Goet$/Foirt/
-    - derive/^Gpiek$/Fpierk/
-    - derive/^Gpiek$/Fpiirk/
     - derive/^Gpiet$/Fpiert/
     - derive/^Gpiet$/Fpiirt/
     - derive/^Gpiê$/Fpie/
@@ -301,8 +297,6 @@ speller:
     - derive/^Gteu$/Ftiru/
     - derive/^Gtiek$/Ftierk/
     - derive/^Gtiek$/Ftiirk/
-    - derive/^Gtiêk$/Ftieek/
-    - derive/^Gtiêk$/Ftiek/
     - derive/^Gtiên$/Ftieen/
     - derive/^Gtiên$/Ftien/
     - derive/^Gtiêt$/Ftieet/

@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_sinyi_full_gan_nowenbai
   name: sinyi
-  version: "1.4.1"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_sinyi
   prism: gannyu_sinyi_full_gan_nowenbai
@@ -47,14 +47,6 @@ speller:
     - fuzz/^Gbiek$/Fbiir/
     - derive/^Gbiek$/Fbiirk/
     - fuzz/^Gbiek$/Fbiirt/
-    - fuzz/^Gbiet$/Fbie/
-    - fuzz/^Gbiet$/Fbiek/
-    - fuzz/^Gbiet$/Fbier/
-    - fuzz/^Gbiet$/Fbierk/
-    - derive/^Gbiet$/Fbiert/
-    - fuzz/^Gbiet$/Fbiir/
-    - fuzz/^Gbiet$/Fbiirk/
-    - derive/^Gbiet$/Fbiirt/
     - fuzz/^Gbit$/Fbi/
     - fuzz/^Gbit$/Fbik/
     - derive/^Gbiê$/Fbie/
@@ -278,10 +270,6 @@ speller:
     - fuzz/^Gfot$/Ffok/
     - fuzz/^Gfuk$/Ffu/
     - fuzz/^Gfuk$/Ffut/
-    - derive/^Gfuon$/Ffuen/
-    - derive/^Gfuon$/Ffuern/
-    - derive/^Gfuon$/Ffuirn/
-    - derive/^Gfuon$/Ffun/
     - fuzz/^Gfêk$/Ffe/
     - fuzz/^Gfêk$/Ffee/
     - derive/^Gfêk$/Ffeek/
@@ -1059,14 +1047,6 @@ speller:
     - fuzz/^Gpiaik$/Fpiait/
     - fuzz/^Gpiak$/Fpia/
     - fuzz/^Gpiak$/Fpiat/
-    - fuzz/^Gpiek$/Fpie/
-    - fuzz/^Gpiek$/Fpier/
-    - derive/^Gpiek$/Fpierk/
-    - fuzz/^Gpiek$/Fpiert/
-    - fuzz/^Gpiek$/Fpiet/
-    - fuzz/^Gpiek$/Fpiir/
-    - derive/^Gpiek$/Fpiirk/
-    - fuzz/^Gpiek$/Fpiirt/
     - fuzz/^Gpiet$/Fpie/
     - fuzz/^Gpiet$/Fpiek/
     - fuzz/^Gpiet$/Fpier/
@@ -1426,14 +1406,6 @@ speller:
     - fuzz/^Gtiek$/Ftiirt/
     - fuzz/^Gtit$/Fti/
     - fuzz/^Gtit$/Ftik/
-    - fuzz/^Gtiêk$/Ftie/
-    - fuzz/^Gtiêk$/Ftiee/
-    - derive/^Gtiêk$/Ftieek/
-    - fuzz/^Gtiêk$/Ftieet/
-    - derive/^Gtiêk$/Ftiek/
-    - fuzz/^Gtiêk$/Ftiet/
-    - fuzz/^Gtiêk$/Ftiê/
-    - fuzz/^Gtiêk$/Ftiêt/
     - derive/^Gtiên$/Ftieen/
     - derive/^Gtiên$/Ftien/
     - fuzz/^Gtiêt$/Ftie/
